@@ -1,4 +1,4 @@
-# myHUD
+# CHUD
 
 ## Requirements
 
