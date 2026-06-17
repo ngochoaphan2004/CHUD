@@ -1,0 +1,15 @@
+*.lock
+**/.DS_Store
+.vscode/
+build/
+sdkconfig.old
+#sdkconfig
+
+managed_components/
+**/backup/
+**/cache/
+.clangd
+tools/
+
+log.*.txt
+devtty*.txt

@@ -1,0 +1,15 @@
+idf_component_register(
+    SRCS
+        fonts/roboto_bold_128.c
+        fonts/roboto_regular_24.c
+        images/gauge6000_320_png.c
+        images/gauge8000_320_png.c
+        screens/home_screen.c
+        screens/settings_screen.c
+        ui_helpers.c
+        ui.c
+    INCLUDE_DIRS
+        .
+    REQUIRES
+        lvgl
+)

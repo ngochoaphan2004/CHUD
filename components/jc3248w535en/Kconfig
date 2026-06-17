@@ -1,0 +1,44 @@
+menu "Board Support Package (JC3248W535EN)"
+    menu "Board Capabilities"
+        
+        config BSP_CAPS_DISPLAY
+            bool "Enable Display support"
+            default y
+            help
+              Enable support for display hardware on this BSP.
+
+        config BSP_CAPS_TOUCH
+            bool "Enable Touch support"
+            depends on BSP_CAPS_DISPLAY
+            default y
+            help
+              Enable support for touch input hardware on this BSP.
+
+        config BSP_CAPS_LIGHT_SENSOR
+            bool "Enable Light Sensor support"
+            default y
+            help
+              Enable support for ambient light sensor hardware on this BSP.
+
+        config BSP_CAPS_OBDCAN
+            bool "Enable OBD CAN support"
+            default y
+            help
+              Enable support for OBD-II CAN bus hardware on this BSP.
+        
+        config BSP_CAPS_VBAT_SEN
+            bool "Enable VBAT sensing support"
+            depends on BSP_CAPS_OBDCAN
+            default y
+            help
+              Enable support for battery voltage sensing hardware on this BSP.
+
+        config BSP_CAPS_VBAT_WAKEUP
+            bool "Enable VBAT wakeup support"
+            depends on BSP_CAPS_VBAT_SEN
+            default y
+            help
+            Enable support for waking up the system from low-power states
+            using battery voltage sensing hardware on this BSP.
+    endmenu
+endmenu

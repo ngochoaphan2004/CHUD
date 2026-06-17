@@ -1,0 +1,13 @@
+version: "0.0.1"
+description: "BSP for JC3248W535EN"
+
+targets:
+  - esp32s3
+
+tags:
+  - bsp
+
+dependencies:
+  lvgl/lvgl: ^9.5.0
+  espressif/esp_lvgl_port: ^2.7.2
+  espressif/esp_lcd_axs15231b: ^2.1.0

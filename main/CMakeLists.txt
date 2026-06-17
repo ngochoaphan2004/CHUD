@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS
+        myhud_task.c
+    INCLUDE_DIRS
+        .
+    REQUIRES
+        jc3248w535en
+        ui
+)
